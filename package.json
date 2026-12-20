@@ -2,10 +2,10 @@
   "name": "chatplace-qa",
   "private": true,
   "scripts": {
-    "test": "playwright test tests/funnel.spec.ts tests/public.spec.ts",
+    "test": "playwright test --project=smoke --project=regression",
     "typecheck": "tsc --noEmit",
-    "live": "playwright test tests/cabinet.spec.ts --headed --workers=1",
-    "ui": "playwright test tests/public.spec.ts"
+    "live": "playwright test --project=live",
+    "ui": "playwright test --project=smoke"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",
