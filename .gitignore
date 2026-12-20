@@ -1,0 +1,11 @@
+.env*
+*.har
+*.log
+*.zip
+*.png
+*.jpg
+.auth/
+node_modules/
+test-results/
+playwright-report/
+.DS_Store

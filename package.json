@@ -1,0 +1,15 @@
+{
+  "name": "chatplace-qa",
+  "private": true,
+  "scripts": {
+    "test": "playwright test tests/funnel.spec.ts tests/public.spec.ts",
+    "typecheck": "tsc --noEmit",
+    "live": "playwright test tests/cabinet.spec.ts --headed --workers=1",
+    "ui": "playwright test tests/public.spec.ts"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.66.1",
+    "@types/node": "26.6.12",
+    "typescript": "7.1.2"
+  }
+}
