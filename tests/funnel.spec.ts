@@ -29,7 +29,7 @@ test.describe("Образцы воронки", () => {
       expect(received).toBeGreaterThan(0);
       const percent = 100 * data.buttonsStatistic.total / received;
       expect(data.ctr).toBe(percent);
-      // В ответе сервера после имени поля есть пробел.
+      // CP-03: сервер отдаёт ключ с пробелом. После исправления тест упадёт, это сигнал обновить проверку.
       expect(data["totalConversion "]).toBe(percent);
     });
   }
