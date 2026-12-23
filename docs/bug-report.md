@@ -27,7 +27,7 @@
 
 | Список сценариев | Отчёт того же сценария |
 | --- | --- |
-| ![Users 2, Conversion 0%](images/cp-01-list.png) | ![Launched 2, Received link 2, Opened link 2](images/cp-01-funnel.png) |
+| ![Users 2, Conversion 0%](images/cp-01-automations.png) | ![Launched 2, Received link 2, Opened link 2](images/cp-01-report.png) |
 
 **Влияние.** Автор сравнивает сценарии по списку и может отключить рабочий.
 
